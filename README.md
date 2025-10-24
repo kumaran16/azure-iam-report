@@ -17,7 +17,7 @@ Install-Module -Name Az -Force -AllowClobber
 ## Usage
 
 ```powershell
-.\azure-iam-report.ps1 -SubscriptionId "your-subscription-id"
+.\azure-iam-report.ps1
 ```
 
 ## Parameters
